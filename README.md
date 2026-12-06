@@ -1,7 +1,5 @@
- Personal Observatory
-
-**Your personal Earth and Space Monitoring Station\.**
-
+ **Personal Observatory** - vibe coding project
+ 
 Personal Observatory is a web\-based dashboard inspired by NASA mission control centers\. It brings space exploration, Earth monitoring, environmental data, and live camera feeds together in a single futuristic interface\.
 
 Designed primarily for tablets in landscape orientation\.
@@ -45,18 +43,6 @@ Personal Observatory uses publicly available scientific data and external observ
 |Open-Meteo       |Weather data                |
 |Natural Earth    |World map                   |
 |YouTube          |Live camera streams         |
-
-## Technologies
-
-- HTML5
-- CSS3
-- Vanilla JavaScript
-- Public APIs
-- Browser Geolocation API
-- Local Storage
-- YouTube IFrame Player API
-
-No dedicated backend, database, paid subscription, or private API keys are required\.
 
 ## Installation
 
